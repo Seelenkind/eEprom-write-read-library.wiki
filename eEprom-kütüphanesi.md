@@ -23,9 +23,7 @@ ile okumak gerisini kütüphane halledecektir.
 EEPROMA veri kayıt edip okurken dikkat edilecek konular. 
 1.    0-1023 arası sınırlı kayıt yeri adresini yazarken de okurken de biz belirleyeceğiz ve bunu fonksiyona ileteceğiz. Örneğin:
       longWrite(577, -76534322);
-
       long longveri;
-
       longveri = longRead(577);
 
  
