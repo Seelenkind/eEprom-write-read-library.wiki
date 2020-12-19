@@ -4,7 +4,8 @@ daha yararlı ve kullanışlı bir kütüphane oluşturayım dedim.
 Arduino projelerimizde en büyük sıkıntılardan birisi, Arduino donar kalırsa veya güç kaynağı gidip gelirse 
 mevcut önemli verilerin silinmiş olması ve elde edilen önemli sensör verilerinin kaybolması. 
 Bunun için önemli verileri arasıra biryerlere kayıt etme ihtiyacımız doğar.
-İşte bunun için Arduino içerisinde 1024 Byte büyüklüğünde güç kaybı olsa da içindeki verileri saklayabileceği bir yer bulunmaktadır. >> EEPROM 
+İşte bunun için Arduino içerisinde 1024 Byte büyüklüğünde güç kaybı olsa da içindeki verileri saklayabileceği bir yer bulunmaktadır. >> EEPROM
+ 
 Bu kısıtlı alana veri yazıp okumak için her ne kadar Arduino IDE ile bir kütüphane bulunsa da bu kütüphane çok kullanışlı değildir. 
 1 Byte yazıp okumak her ne kadar basit olsa da işin içine int, long, float, String gibi değişkenler girince kendi yazdığımız fonksiyonları kullanmamız gerekmektedir. İşte bu fonksiyonları bir kütüphanede toparladım. 
 zip dosyasını indirip kütüphane ekleme yoluyla IDE'ye ekledikten sonra kod yazarken yapmamız gereken şeyler sırasıyla şöyledir:
