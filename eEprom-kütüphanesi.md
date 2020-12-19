@@ -50,7 +50,7 @@ ben 999999.49f ve 9999999.00 ile maksimum değerler ile başarılı bir şekilde
 
 EEPROM kayıt işlemini oldukça seyrek ve gerçekten lazım olduğunda yapmalı. Flaş belleklerin hepsinde bulunan belirli sayıda yazma / okuma işleminden sonra bozulma hastalığı EEPROM için de geçerlidir. Void loop() içerisinde kullanacak olursanız çok kısa sürede EEPROMUN bozulmasını sağlamış olursunuz. 
 
-
+Zevkli projeler.
 
 
  
