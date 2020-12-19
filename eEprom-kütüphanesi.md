@@ -28,6 +28,30 @@ EEPROMA veri kayıt edip okurken dikkat edilecek konular.
 
       longveri = longRead(577);
 
+2.    Kayıt edeceğimiz değişken tipine göre verilerimiz EEPROM'da farklı sayıda yer kaplayacaklardır. Eğer çokça veri kayıt edip okuyacaksak adres hesaplamasını biz yapacağız ve kodumuzda göz mnünde bulunduracağız. 
+Byte türünden bir veri 1 Byte yer kaplayacaktır .
+int türünden bir veri 2 Byte yer kaplayacaktır 
+long türünden bir veri 4 Byte yer kaplayacaktır 
+float türünden bir veri 4 Byte yer kaplayacaktır 
+String türünden bir veri string uzunluğu kadar Byte yer kaplayacaktır 
+
+örneğin eprom.longWrite(112,875643); ile 112 numaralı adresten başlayarak bir değişken içeriğini kayıt edeceksek bundan sonraki kayıt edeceğimiz veri adresi 112+4 = 116 olmalı 
+yani eprom.floatWrite(116,6543.67f);
+yoksa bir önceki verinin üzerine kayıt etmiş oluruz. 
+
+String tipinden bir veri kayıt ettiğimizde String üzerine \0 için 1 daha eklememiz gerekecektir. 
+eprom.stringWrite(277,"merhaba"); burada merhaba 7 Byte+1 yani 8 Byte yer kaplayacaktır ve bir sonraki verimizi 277+8 = 285'ten itibaren kayıt etmemiz gerekecektir. 
+EEPROM için kayıt edebileceğimiz en sonuncu adres 1023 olacağı için 1020 adresine bir long / float yada 2 harften daha uzun String tipinden veri kayıt etmemiz mümkün olmayacaktır. 
+
+Arduino float hesaplaması çok ta detaylı olmadığı için yazarken ve okurken hatalı değerler elde edebilirisniz 
+ben 999999.49f ve 9999999.00 ile maksimum değerler ile başarılı bir şekilde denedim. 
+
+.ino dosyasında birer adet örnek içeren kod mevcuttur. 
+
+EEPROM kayıt işlemini oldukça seyrek ve gerçekten lazım olduğunda yapmalı. Flaş belleklerin hepsinde bulunan belirli sayıda yazma / okuma işleminden sonra bozulma hastalığı EEPROM için de geçerlidir. Void loop() içerisinde kullanacak olursanız çok kısa sürede EEPROMUN bozulmasını sağlamış olursunuz. 
+
+
+
 
  
 
