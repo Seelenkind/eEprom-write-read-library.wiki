@@ -14,7 +14,7 @@ void setuptan önce ismini kendimizin belirleyeceği bir Object oluşturmak.
 Ben eprom ismini kullandım. 
 eEprom eprom;
 
-bundan sonra yapmamız gerek şey EEPROM'a yazmak istediğimiz değişken tipine göre metodları oluşturduğumuz Object ismi ile birlikte çağırıp verileri fonksiyona (Metod'a) aktarmak. Örneğin 
+bundan sonra yapmamız gereken şey EEPROM'a yazmak istediğimiz değişken tipine göre metodları oluşturduğumuz Object ismi ile birlikte çağırıp verileri fonksiyona (Metod'a) aktarmak. Örneğin 
 eprom.floatWrite(adres, 4567.34f);
 daha sonra bu yazdığımız veriyi okumak için 
 float kayitliveri1;
