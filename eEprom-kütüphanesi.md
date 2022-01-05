@@ -29,7 +29,7 @@ EEPROMA veri kayıt edip okurken dikkat edilecek konular.
 
       longveri = eprom.longRead(577);
 
-2.    Kayıt edeceğimiz değişken tipine göre verilerimiz EEPROM'da farklı sayıda yer kaplayacaklardır. Eğer çokça veri kayıt edip okuyacaksak adres hesaplamasını biz yapacağız ve kodumuzda göz mnünde bulunduracağız. 
+2.    Kayıt edeceğimiz değişken tipine göre verilerimiz EEPROM'da farklı sayıda yer kaplayacaklardır. Eğer çokça veri kayıt edip okuyacaksak adres hesaplamasını biz yapacağız ve kodumuzda göz önünde bulunduracağız. 
 Byte türünden bir veri 1 Byte yer kaplayacaktır .
 int türünden bir veri 2 Byte yer kaplayacaktır 
 long türünden bir veri 4 Byte yer kaplayacaktır 
