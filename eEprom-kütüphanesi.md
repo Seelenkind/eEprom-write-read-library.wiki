@@ -23,11 +23,11 @@ ile okumak gerisini kütüphane halledecektir.
 
 EEPROMA veri kayıt edip okurken dikkat edilecek konular. 
 1.    0-1023 arası sınırlı kayıt yeri adresini yazarken de okurken de biz belirleyeceğiz ve bunu fonksiyona ileteceğiz. Örneğin:
-      eprom.longWrite(577, -76534322);
+      eprom.longintWrite(577, -76534322);
 
       long longveri;
 
-      longveri = eprom.longRead(577);
+      longveri = eprom.longintRead(577);
 
 2.    Kayıt edeceğimiz değişken tipine göre verilerimiz EEPROM'da farklı sayıda yer kaplayacaklardır. Eğer çokça veri kayıt edip okuyacaksak adres hesaplamasını biz yapacağız ve kodumuzda göz önünde bulunduracağız. 
 Byte türünden bir veri 1 Byte yer kaplayacaktır .
@@ -36,7 +36,7 @@ long türünden bir veri 4 Byte yer kaplayacaktır
 float türünden bir veri 4 Byte yer kaplayacaktır 
 String türünden bir veri string uzunluğu kadar Byte yer kaplayacaktır 
 
-örneğin eprom.longWrite(112,875643); ile 112 numaralı adresten başlayarak bir değişken içeriğini kayıt edeceksek bundan sonraki kayıt edeceğimiz veri adresi 112+4 = 116 olmalı 
+örneğin eprom.longintWrite(112,875643); ile 112 numaralı adresten başlayarak bir değişken içeriğini kayıt edeceksek bundan sonraki kayıt edeceğimiz veri adresi 112+4 = 116 olmalı 
 yani eprom.floatWrite(116,6543.67f);
 yoksa bir önceki verinin üzerine kayıt etmiş oluruz. 
 
